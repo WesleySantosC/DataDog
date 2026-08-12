@@ -1,0 +1,5 @@
+# INSTAÇÃO #
+# python3 -m pip install -r requirements.txt
+requests==2.27.1
+psycopg2-binary==2.9.8
+python-dotenv==0.20.0
